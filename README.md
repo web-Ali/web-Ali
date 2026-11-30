@@ -39,8 +39,6 @@
 
 
 
- 
- ### Чтобы я хотел изучить  в будущем:
 ![GraphQL](https://img.shields.io/badge/-GraphQL-black?style=for-the-badge)
  <img alt="Mongo-DB" src="https://img.shields.io/badge/-Mongo_DB-red?style=for-the-badge&logo=MongoDB&logoColor=black" />
 
